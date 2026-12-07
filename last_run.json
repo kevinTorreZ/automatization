@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-06",
+  "last_successful_run": "2026-12-07",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -621,7 +621,10 @@
     "\ud83e\udddf survive the apocalypse": 116139828947259,
     "Be a lucky block": 124473577469410,
     "Blind shot": 118614517739521,
-    "Sky fighters": 114226238552788
+    "Sky fighters": 114226238552788,
+    "Chessblox": 80635699394381,
+    "Kick for footballers": 79072968750870,
+    "Be god": 111817199491433
   },
   "rscripts_uploaded_ids": [
     "682e93850f1f243a3edbb447",
@@ -767,6 +770,7 @@
     "6a2513306bfa58e1e70dc286",
     "6a254390dd3f1d0cc6c82e6c",
     "6a2557a755035f531c6e2c3f",
+    "6a25ea9e2e7cde236d34212e",
     "6a2624d0378c3c84f7fbf2db",
     "6a270f522e7cde236d61cb52",
     "6a272e74e7651c33d4cfc3e8",
@@ -1595,7 +1599,13 @@
     "6b1496abe2ee020c5ac7abd6",
     "6b14b98859b7f94be41300ae",
     "6b14cb47aad9a01da5127fc7",
-    "6b1512d359b7f94be4136f9f"
+    "6b1512d359b7f94be4136f9f",
+    "6b156bddb68c660ae99a0dd0",
+    "6b156ced0767ad0286ea3641",
+    "6b158fcc0767ad0286ea70fd",
+    "6b15c0c071599d9e373bfbfb",
+    "6b15d2df0767ad0286eadb36",
+    "6b15f23471599d9e373c3b1a"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/blox-fruits-script-amethyst-hub/",
@@ -1639,6 +1649,7 @@
     "https://scriptpastebin.com/king-legacy-script-omg-hub/",
     "https://scriptpastebin.com/king-legacy-script-spectrum-hub/",
     "https://scriptpastebin.com/redz-hub-blox-fruits-script/",
+    "https://scriptpastebin.com/snipe-for-animals-script-adonis-hub/",
     "https://scriptpastebin.com/snipe-for-animals-script-gold-hub/",
     "https://scriptpastebin.com/snipe-for-animals-script-liy-hub/",
     "https://scriptpastebin.com/snipe-for-animals-script-school-hub/",
