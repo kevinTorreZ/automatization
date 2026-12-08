@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-07",
+  "last_successful_run": "2026-12-08",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -624,7 +624,14 @@
     "Sky fighters": 114226238552788,
     "Chessblox": 80635699394381,
     "Kick for footballers": 79072968750870,
-    "Be god": 111817199491433
+    "Be god": 111817199491433,
+    "Realistic hunting": 116884863643647,
+    "Realistic bike crashes": 86643068378208,
+    "Half punch": 73547227876007,
+    "\ud83c\udf33 build outdoor houses!": 132267442422228,
+    "Jump for brainrots!": 139299356663913,
+    "Survive lava for brainrots!": 119987266683883,
+    "Old fntd": 112786496955285
   },
   "rscripts_uploaded_ids": [
     "682e93850f1f243a3edbb447",
@@ -641,6 +648,8 @@
     "69751ca741ce13d5612f27f6",
     "6976aaaeca308979786a1542",
     "698034d0c78772944e5ff4b6",
+    "699114cb9eb6e21c7ad8e02f",
+    "699247249eb6e21c7a4f3500",
     "699e170f49eb7d06b0ef00b9",
     "69a3ca10da3ea915ba98b186",
     "69a3caa9da3ea915ba98eb68",
@@ -1605,7 +1614,19 @@
     "6b158fcc0767ad0286ea70fd",
     "6b15c0c071599d9e373bfbfb",
     "6b15d2df0767ad0286eadb36",
-    "6b15f23471599d9e373c3b1a"
+    "6b15f23471599d9e373c3b1a",
+    "6b16a715eb1e8b13085c9a64",
+    "6b16d58ceb1e8b13085cdb83",
+    "6b172df73b847ba06defaf57",
+    "6b17457a7cb29cc7b6a4da5a",
+    "6b17516571599d9e373dbc96",
+    "6b176ca547a3b0e0d193a0ed",
+    "6b177e8347a3d0823fb933ac",
+    "6b1788f8dd693dd77bc5e7da",
+    "6b17a773dd693dd77bc6027a",
+    "6b17aed012ce619683414660",
+    "6b17b98ad95722b78ae74ee7",
+    "6b17da4bdd693dd77bc632d8"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/blox-fruits-script-amethyst-hub/",
@@ -1619,6 +1640,7 @@
     "https://scriptpastebin.com/blox-fruits-script-comet-hub/",
     "https://scriptpastebin.com/blox-fruits-script-crimson-hub/",
     "https://scriptpastebin.com/blox-fruits-script-dagger-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-delima-hub/",
     "https://scriptpastebin.com/blox-fruits-script-eclipse-hub/",
     "https://scriptpastebin.com/blox-fruits-script-ez-hub/",
     "https://scriptpastebin.com/blox-fruits-script-flen-hub/",
