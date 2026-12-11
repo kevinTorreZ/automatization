@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-10",
+  "last_successful_run": "2026-12-11",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -643,7 +643,11 @@
     "Ro-cam": 72746154142907,
     "Fleet empire": 128776499486135,
     "Rofront": 137151641329864,
-    "License plate generator": 138578132401096
+    "License plate generator": 138578132401096,
+    "Draw me! \ud83c\udfa8": 80898524797320,
+    "Critical tower defense": 5543622168,
+    "Anime pixel defense": 119794779241962,
+    "Scp: roleplay": 5041144419
   },
   "rscripts_uploaded_ids": [
     "682e93850f1f243a3edbb447",
@@ -1559,6 +1563,7 @@
     "6b09701ad8803ec6b39e97d0",
     "6b097ca1398b708503466ce4",
     "6b097cdf376d69bd9d664933",
+    "6b09d412398b70850346ee89",
     "6b09f4ee1ec0ee3b29d54bbe",
     "6b0a3db38190ba8e42cd99cf",
     "6b0a5e348190ba8e42cdbeb2",
@@ -1666,13 +1671,22 @@
     "6b19dc1247a3d0823fbbb676",
     "6b19eca4d95722b78ae9b1de",
     "6b19f33847a3b0e0d1965b52",
-    "6b1a839f47a3d0823fbc6039"
+    "6b1a839f47a3d0823fbc6039",
+    "6b1aa07447a3b0e0d1970b34",
+    "6b1aa15ad95722b78aea6b65",
+    "6b1aacdc47a3d0823fbc91d2",
+    "6b1acfe547a3d0823fbcc3b0",
+    "6b1ad06e12ce61968344c30c",
+    "6b1b3112276090e17998fbb0",
+    "6b1b658b6f4620f0cb183a12"
   ],
   "spb_seen_links": [
+    "https://scriptpastebin.com/anime-pixel-legends-script-apl-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-bigfroot-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-cm-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-liy-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-ouroboros-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-project-madara-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-solix-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-song-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-zero-impact-hub/",
@@ -1692,6 +1706,7 @@
     "https://scriptpastebin.com/blox-fruits-script-ez-hub/",
     "https://scriptpastebin.com/blox-fruits-script-flen-hub/",
     "https://scriptpastebin.com/blox-fruits-script-garnet-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-gavz-hub/",
     "https://scriptpastebin.com/blox-fruits-script-glacier-hub/",
     "https://scriptpastebin.com/blox-fruits-script-lavz-hub/",
     "https://scriptpastebin.com/blox-fruits-script-lunar-hub/",
