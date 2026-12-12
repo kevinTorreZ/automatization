@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-11",
+  "last_successful_run": "2026-12-12",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -647,9 +647,16 @@
     "Draw me! \ud83c\udfa8": 80898524797320,
     "Critical tower defense": 5543622168,
     "Anime pixel defense": 119794779241962,
-    "Scp: roleplay": 5041144419
+    "Scp: roleplay": 5041144419,
+    "Hide in drawings \ud83c\udfa8": 113133870727762,
+    "Noob tower defense 2 \u2604\ufe0f": 107692872394679,
+    "Rocitizens": 137877687,
+    "Dead rails": 116495829188952,
+    "Apocalypse rising 2": 863266079,
+    "Huss valley": 107535308163741
   },
   "rscripts_uploaded_ids": [
+    "67bdfce50160ca9797391e31",
     "682e93850f1f243a3edbb447",
     "683f8a8e71a5678b4973b53c",
     "68ff5ac7dc017bef0cb989d9",
@@ -1678,13 +1685,27 @@
     "6b1acfe547a3d0823fbcc3b0",
     "6b1ad06e12ce61968344c30c",
     "6b1b3112276090e17998fbb0",
-    "6b1b658b6f4620f0cb183a12"
+    "6b1b658b6f4620f0cb183a12",
+    "6b1bed6884dc72eaf702e37e",
+    "6b1c013a792547e19976acd3",
+    "6b1c16fe84dc72eaf7032386",
+    "6b1c3923dedaa1e4646625f7",
+    "6b1c5442792547e1997735d7",
+    "6b1c64f7792547e1997750a7",
+    "6b1c9a97dedaa1e46466b32d",
+    "6b1cb747792547e19977c32c",
+    "6b1cb928dedaa1e46466de5f",
+    "6b1ccc4adedaa1e46466fa54",
+    "6b1d2303276090e1799b6a35"
   ],
   "spb_seen_links": [
+    "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-apl-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-bigfroot-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-cm-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-liy-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-lumin-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-native-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-ouroboros-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-project-madara-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-solix-hub/",
@@ -1718,6 +1739,7 @@
     "https://scriptpastebin.com/blox-fruits-script-simple-hub/",
     "https://scriptpastebin.com/blox-fruits-script-solar-hub/",
     "https://scriptpastebin.com/blox-fruits-script-sunz-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-watermelon-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-akkiwi-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-bigfroot-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-liy-hub/",
