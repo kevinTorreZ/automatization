@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-12",
+  "last_successful_run": "2026-12-13",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -653,7 +653,12 @@
     "Rocitizens": 137877687,
     "Dead rails": 116495829188952,
     "Apocalypse rising 2": 863266079,
-    "Huss valley": 107535308163741
+    "Huss valley": 107535308163741,
+    "Jazz band simulator": 115705328300641,
+    "The lost front": 102871156420149,
+    "Fated realms": 94585002408436,
+    "Banana eats": 4448566543,
+    "Name them all": 99066225512279
   },
   "rscripts_uploaded_ids": [
     "67bdfce50160ca9797391e31",
@@ -1696,7 +1701,16 @@
     "6b1cb747792547e19977c32c",
     "6b1cb928dedaa1e46466de5f",
     "6b1ccc4adedaa1e46466fa54",
-    "6b1d2303276090e1799b6a35"
+    "6b1d2303276090e1799b6a35",
+    "6b1d2fcadedaa1e464678e0d",
+    "6b1d7834dedaa1e46468219c",
+    "6b1d7a0084dc72eaf7050965",
+    "6b1e010384dc72eaf705d4dd",
+    "6b1e07e6276090e1799ce4e9",
+    "6b1e259e2ffe934f1baf53c4",
+    "6b1e55462ffe934f1bafa47e",
+    "6b1e65dfaec84674e93f3c92",
+    "6b1e70d4143cd3c16ca83f07"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
