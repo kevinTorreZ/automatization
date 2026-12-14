@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-13",
+  "last_successful_run": "2026-12-14",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -658,7 +658,12 @@
     "The lost front": 102871156420149,
     "Fated realms": 94585002408436,
     "Banana eats": 4448566543,
-    "Name them all": 99066225512279
+    "Name them all": 99066225512279,
+    "Versus": 110350077482444,
+    "Reverse tower defense": 97517793711454,
+    "Helmetcam": 124079485347539,
+    "Roll army to fight!": 121878647227079,
+    "Mog: ascension": 114734437066467
   },
   "rscripts_uploaded_ids": [
     "67bdfce50160ca9797391e31",
@@ -1691,6 +1696,7 @@
     "6b1ad06e12ce61968344c30c",
     "6b1b3112276090e17998fbb0",
     "6b1b658b6f4620f0cb183a12",
+    "6b1bcef5dedaa1e4646589e7",
     "6b1bed6884dc72eaf702e37e",
     "6b1c013a792547e19976acd3",
     "6b1c16fe84dc72eaf7032386",
@@ -1710,7 +1716,20 @@
     "6b1e259e2ffe934f1baf53c4",
     "6b1e55462ffe934f1bafa47e",
     "6b1e65dfaec84674e93f3c92",
-    "6b1e70d4143cd3c16ca83f07"
+    "6b1e70d4143cd3c16ca83f07",
+    "6b1e7f22aec84674e93f6b71",
+    "6b1e89672ffe934f1bb00462",
+    "6b1e8dbd2ffe934f1bb00e69",
+    "6b1e8f38a6837030034db383",
+    "6b1e94fba6837030034dbe72",
+    "6b1ead0aa6837030034df6b7",
+    "6b1eb21f143cd3c16ca8c25a",
+    "6b1eb300aec84674e93fd365",
+    "6b1ecad75432b347e1949983",
+    "6b1ece36aec84674e940104f",
+    "6b1ed2895432b347e194ac69",
+    "6b1ee1b92ffe934f1bb0c444",
+    "6b1f5d4e2ffe934f1bb189d0"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
@@ -1719,11 +1738,14 @@
     "https://scriptpastebin.com/anime-pixel-legends-script-cm-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-liy-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-lumin-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-mystrix-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-native-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-no-lag-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-ouroboros-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-project-madara-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-solix-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-song-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-speed-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-zero-impact-hub/",
     "https://scriptpastebin.com/blox-fruits-script-amethyst-hub/",
     "https://scriptpastebin.com/blox-fruits-script-aquamarine-hub/",
@@ -1738,6 +1760,7 @@
     "https://scriptpastebin.com/blox-fruits-script-dagger-hub/",
     "https://scriptpastebin.com/blox-fruits-script-delima-hub/",
     "https://scriptpastebin.com/blox-fruits-script-eclipse-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-ember-hub/",
     "https://scriptpastebin.com/blox-fruits-script-ez-hub/",
     "https://scriptpastebin.com/blox-fruits-script-flen-hub/",
     "https://scriptpastebin.com/blox-fruits-script-garnet-hub/",
