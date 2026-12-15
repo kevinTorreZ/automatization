@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-14",
+  "last_successful_run": "2026-12-15",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -663,9 +663,12 @@
     "Reverse tower defense": 97517793711454,
     "Helmetcam": 124079485347539,
     "Roll army to fight!": 121878647227079,
-    "Mog: ascension": 114734437066467
+    "Mog: ascension": 114734437066467,
+    "Cheese escape": 5777099015,
+    "Urban reload \ud83d\udc80": 84448037861644
   },
   "rscripts_uploaded_ids": [
+    "678d11f9a8347da1151052c6",
     "67bdfce50160ca9797391e31",
     "682e93850f1f243a3edbb447",
     "683f8a8e71a5678b4973b53c",
@@ -1441,6 +1444,7 @@
     "6af1a7aaccb550b2c504e0df",
     "6af21d03aeb273fbec87fd18",
     "6af2274a717c6fb97d6d4eb9",
+    "6af23562717c6fb97d6d5e5d",
     "6af24b501c966e67c2b8e937",
     "6af24e999630e3403041d50c",
     "6af24eae1c966e67c2b8ec7c",
@@ -1725,11 +1729,19 @@
     "6b1ead0aa6837030034df6b7",
     "6b1eb21f143cd3c16ca8c25a",
     "6b1eb300aec84674e93fd365",
+    "6b1ec882a6837030034e3647",
     "6b1ecad75432b347e1949983",
     "6b1ece36aec84674e940104f",
     "6b1ed2895432b347e194ac69",
     "6b1ee1b92ffe934f1bb0c444",
-    "6b1f5d4e2ffe934f1bb189d0"
+    "6b1f5d4e2ffe934f1bb189d0",
+    "6b1ff545a6837030034fda4f",
+    "6b1ff5c2143cd3c16caaa0c7",
+    "6b1ff713a6837030034fdd21",
+    "6b1ff9272ffe934f1bb2448f",
+    "6b2028a55432b347e1969b9a",
+    "6b2036515432b347e196b2fc",
+    "6b205dddaec84674e9426287"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
@@ -1776,6 +1788,7 @@
     "https://scriptpastebin.com/blox-fruits-script-simple-hub/",
     "https://scriptpastebin.com/blox-fruits-script-solar-hub/",
     "https://scriptpastebin.com/blox-fruits-script-sunz-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-trident-hub/",
     "https://scriptpastebin.com/blox-fruits-script-watermelon-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-akkiwi-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-bigfroot-hub/",
@@ -1784,9 +1797,11 @@
     "https://scriptpastebin.com/break-and-steal-an-egg-script-lynx-hub/",
     "https://scriptpastebin.com/break-and-steal-an-egg-script-serenity-hub/",
     "https://scriptpastebin.com/fisch-script-alchemy-hub/",
+    "https://scriptpastebin.com/fisch-script-axon-hub/",
     "https://scriptpastebin.com/fisch-script-iridium-hub/",
     "https://scriptpastebin.com/fisch-script-lunor-hub/",
     "https://scriptpastebin.com/fisch-script-meng-hub/",
+    "https://scriptpastebin.com/fisch-script-speed-hub/",
     "https://scriptpastebin.com/fisch-script-zenith-hub/",
     "https://scriptpastebin.com/king-legacy-script-axon-hub/",
     "https://scriptpastebin.com/king-legacy-script-ntt-hub/",
