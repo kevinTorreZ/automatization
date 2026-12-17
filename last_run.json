@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-16",
+  "last_successful_run": "2026-12-17",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -670,7 +670,10 @@
     "\u26a1ninja legends": 3956818381,
     "Steal with spider arms\ud83d\udd77\ufe0f": 120413462077800,
     "Bridger: western": 99449877692519,
-    "Supernatural realm": 113890950093491
+    "Supernatural realm": 113890950093491,
+    "Link start": 126607615038559,
+    "Steal a garden!\ud83c\udf3d": 134699215023675,
+    "Build an ai": 125668991074299
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -1779,7 +1782,13 @@
     "6b21ec199c562c72097316d2",
     "6b21ec4b9c562c7209731719",
     "6b21ed3534cdf728c36eff5f",
-    "6b2213d539a53d99c62ffed8"
+    "6b2213d539a53d99c62ffed8",
+    "6b22a05c34cdf728c36fd008",
+    "6b22e3169c562c7209743b5e",
+    "6b22f07834cdf728c3704aa2",
+    "6b22f18e34cdf728c3704d01",
+    "6b23095939a53d99c6313a99",
+    "6b231dfb9c562c7209748587"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
