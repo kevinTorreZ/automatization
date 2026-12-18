@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-17",
+  "last_successful_run": "2026-12-18",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -673,7 +673,11 @@
     "Supernatural realm": 113890950093491,
     "Link start": 126607615038559,
     "Steal a garden!\ud83c\udf3d": 134699215023675,
-    "Build an ai": 125668991074299
+    "Build an ai": 125668991074299,
+    "Steal an anime pack": 133151378618377,
+    "Rob rush": 134478737307892,
+    "Road to area 51": 115862955981341,
+    "Chop a tree and grow an egg": 86473586185495
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -1788,11 +1792,18 @@
     "6b22f07834cdf728c3704aa2",
     "6b22f18e34cdf728c3704d01",
     "6b23095939a53d99c6313a99",
-    "6b231dfb9c562c7209748587"
+    "6b231dfb9c562c7209748587",
+    "6b2404ad9c562c7209759674",
+    "6b24176534cdf728c371c0e1",
+    "6b24277739a53d99c632a609",
+    "6b2436d843bac07259daa39b",
+    "6b243ab539a53d99c632bf59",
+    "6b24a4d439a53d99c6333aec"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-apl-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-axon-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-bigfroot-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-cm-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-liy-hub/",
@@ -1802,9 +1813,11 @@
     "https://scriptpastebin.com/anime-pixel-legends-script-no-lag-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-ouroboros-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-project-madara-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-puck-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-solix-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-song-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-speed-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-yuto-hub-kaitun/",
     "https://scriptpastebin.com/anime-pixel-legends-script-zero-impact-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script/",
     "https://scriptpastebin.com/blox-fruits-script-amethyst-hub/",
