@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-18",
+  "last_successful_run": "2026-12-19",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -677,13 +677,17 @@
     "Steal an anime pack": 133151378618377,
     "Rob rush": 134478737307892,
     "Road to area 51": 115862955981341,
-    "Chop a tree and grow an egg": 86473586185495
+    "Chop a tree and grow an egg": 86473586185495,
+    "Survival games": 124321724131587,
+    "Ricochet snipers": 93248152156152,
+    "Treasure hunt simulator": 1345139196
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
     "67bdfce50160ca9797391e31",
     "682e93850f1f243a3edbb447",
     "683f8a8e71a5678b4973b53c",
+    "6893af33a52af8f441a9945c",
     "68ff5ac7dc017bef0cb989d9",
     "69359a0e57b91aba20fcf9b9",
     "695643bf455c5acf8520789d",
@@ -1798,7 +1802,18 @@
     "6b24277739a53d99c632a609",
     "6b2436d843bac07259daa39b",
     "6b243ab539a53d99c632bf59",
-    "6b24a4d439a53d99c6333aec"
+    "6b24a4d439a53d99c6333aec",
+    "6b253fe8b2861dd44bd53ffd",
+    "6b2561025830e3bb51a0969d",
+    "6b258426918be27f3b37a611",
+    "6b25878bb2861dd44bd5b448",
+    "6b2596b0b2861dd44bd5ca80",
+    "6b25c65a1b224361848fcb79",
+    "6b25c69bb2861dd44bd60ea0",
+    "6b25e6f9b2861dd44bd63a14",
+    "6b26106c1b22436184903489",
+    "6b26181e1b22436184904082",
+    "6b2653bc918be27f3b38c4dd"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
@@ -1814,6 +1829,7 @@
     "https://scriptpastebin.com/anime-pixel-legends-script-ouroboros-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-project-madara-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-puck-hub/",
+    "https://scriptpastebin.com/anime-pixel-legends-script-serenity-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-solix-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-song-hub/",
     "https://scriptpastebin.com/anime-pixel-legends-script-speed-hub/",
@@ -1828,6 +1844,7 @@
     "https://scriptpastebin.com/blox-fruits-script-banana-hub-free/",
     "https://scriptpastebin.com/blox-fruits-script-basic-hub/",
     "https://scriptpastebin.com/blox-fruits-script-bloom-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-blossom-hub/",
     "https://scriptpastebin.com/blox-fruits-script-buddy-hub/",
     "https://scriptpastebin.com/blox-fruits-script-comet-hub/",
     "https://scriptpastebin.com/blox-fruits-script-crimson-hub/",
