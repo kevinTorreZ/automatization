@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-19",
+  "last_successful_run": "2026-12-20",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -680,7 +680,9 @@
     "Chop a tree and grow an egg": 86473586185495,
     "Survival games": 124321724131587,
     "Ricochet snipers": 93248152156152,
-    "Treasure hunt simulator": 1345139196
+    "Treasure hunt simulator": 1345139196,
+    "Feed a million people": 102015885395477,
+    "Laundry simulator": 6305942109
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -1813,7 +1815,11 @@
     "6b25e6f9b2861dd44bd63a14",
     "6b26106c1b22436184903489",
     "6b26181e1b22436184904082",
-    "6b2653bc918be27f3b38c4dd"
+    "6b2653bc918be27f3b38c4dd",
+    "6b26be92adb0c270b749051d",
+    "6b26c8c5918be27f3b399d36",
+    "6b26d0c9918be27f3b39adbb",
+    "6b274652adb0c270b749f331"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
@@ -1856,6 +1862,7 @@
     "https://scriptpastebin.com/blox-fruits-script-flen-hub/",
     "https://scriptpastebin.com/blox-fruits-script-garnet-hub/",
     "https://scriptpastebin.com/blox-fruits-script-gavz-hub/",
+    "https://scriptpastebin.com/blox-fruits-script-gb-hub/",
     "https://scriptpastebin.com/blox-fruits-script-glacier-hub/",
     "https://scriptpastebin.com/blox-fruits-script-lavz-hub/",
     "https://scriptpastebin.com/blox-fruits-script-lunar-hub/",
