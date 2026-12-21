@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-20",
+  "last_successful_run": "2026-12-21",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -682,7 +682,8 @@
     "Ricochet snipers": 93248152156152,
     "Treasure hunt simulator": 1345139196,
     "Feed a million people": 102015885395477,
-    "Laundry simulator": 6305942109
+    "Laundry simulator": 6305942109,
+    "Slap volleyball!": 129047269843989
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -1819,7 +1820,13 @@
     "6b26be92adb0c270b749051d",
     "6b26c8c5918be27f3b399d36",
     "6b26d0c9918be27f3b39adbb",
-    "6b274652adb0c270b749f331"
+    "6b274652adb0c270b749f331",
+    "6b2835e2e8e4ae1069629ed8",
+    "6b2837bf0c56560cca12af99",
+    "6b2847190c56560cca12cf99",
+    "6b285a75e8e4ae106962e4d8",
+    "6b28773f0c56560cca131c5e",
+    "6b289c5e90a9e5e4ba22967a"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
