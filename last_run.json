@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-29",
+  "last_successful_run": "2026-12-30",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -751,7 +751,10 @@
     "Throw huss burgers for animals!": 138157787973729,
     "Hoop for nba stars": 70473630801397,
     "Race an egg": 74606984682652,
-    "\ud83c\udf84half ragdoll": 123731982401408
+    "\ud83c\udf84half ragdoll": 123731982401408,
+    "Pummu talladega": 7670825572,
+    "Pordier at war": 8791578652,
+    "Desertstorm": 115872975504419
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -970,6 +973,7 @@
     "6a321e2c6121a7f326a0d3fb",
     "6a3267bee0797c9aae65b846",
     "6a32721e668fc8bddca056ff",
+    "6a32d6e2eaa2f8c2e3cd6edf",
     "6a345a1fb995889638611cec",
     "6a34c6c411248572c956e5af",
     "6a34d20c5bad90d7a68dc91b",
@@ -1126,6 +1130,7 @@
     "6a4df910b08ed45a04e6e43f",
     "6a4e1f8016133f0631367750",
     "6a4e26916991d0a682364e38",
+    "6a4eaec630a12d8543e57834",
     "6a4f14145f701019c461c42f",
     "6a4f2421ba7fb1002ed4c955",
     "6a4f55805f701019c46a063f",
@@ -1252,6 +1257,7 @@
     "6a7bd0ce7cc3c5ae1c3ab3ce",
     "6a7d2be0e48e8c02cba3a115",
     "6a7d4614a00bea0a2e2cba36",
+    "6a7dabb67e7ee1bcebfd8975",
     "6a7db3c42de4eba46960c528",
     "6a7e88f0a393147655cf9b04",
     "6a7e8e9f2de4eba4696120af",
@@ -2052,7 +2058,12 @@
     "6b32c869a6eb6a2651419255",
     "6b32c8a9008dcfd9986900d3",
     "6b32cdd59605099c46c1773d",
-    "6b3311dad631a758e7bfdd4b"
+    "6b3311dad631a758e7bfdd4b",
+    "6b341bf4cad668514ffe8b78",
+    "6b34390d8a939e60ec41e6ee",
+    "6b343ce45729488b8952ac3e",
+    "6b347ae499ecb439721d2931",
+    "6b347b3fcad668514fff31de"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
