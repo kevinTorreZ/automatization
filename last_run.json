@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-30",
+  "last_successful_run": "2026-12-31",
   "known_categories": {
     "Blox fruits": 2753915549,
     "Sailor piece": 77747658251236,
@@ -754,7 +754,10 @@
     "\ud83c\udf84half ragdoll": 123731982401408,
     "Pummu talladega": 7670825572,
     "Pordier at war": 8791578652,
-    "Desertstorm": 115872975504419
+    "Desertstorm": 115872975504419,
+    "Phonk chess": 98440368952605,
+    "Velo": 140143617091915,
+    "Color mix": 109198498098714
   },
   "rscripts_uploaded_ids": [
     "678d11f9a8347da1151052c6",
@@ -2063,7 +2066,16 @@
     "6b34390d8a939e60ec41e6ee",
     "6b343ce45729488b8952ac3e",
     "6b347ae499ecb439721d2931",
-    "6b347b3fcad668514fff31de"
+    "6b347b3fcad668514fff31de",
+    "6b351dae99ecb439721e3d74",
+    "6b352e9112ed6ed799970132",
+    "6b356b6e99ecb439721ee0cc",
+    "6b356f865729488b8954caf2",
+    "6b3571c8cad668514f00f57d",
+    "6b358c2d5729488b895503c2",
+    "6b35bec78275ed032a77dda4",
+    "6b35f1b38275ed032a782f3e",
+    "6b35f25ef6801bc5b1dcc4cd"
   ],
   "spb_seen_links": [
     "https://scriptpastebin.com/anime-pixel-legends-script-ajjans-hub/",
